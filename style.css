@@ -80,3 +80,8 @@ footer{color:var(--mute);font-size:13px;border-top:1.5px solid var(--line);margi
 @media (max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.kpi{grid-template-columns:repeat(3,minmax(0,1fr))}
 .kpi div:nth-child(4){border-left:0}.kpi div:nth-child(n+4){border-top:1.5px solid #0b0b0b}}
 @media (max-width:600px){body{font-size:15.5px}h2{font-size:19px}.hide-m{display:none}.kpi b{font-size:21px}}
+/* 手機版寬表格（2026-12-16）：表格比螢幕寬時右緣淡出，提示可以往右滑（.more 由 JS 判斷）；
+   評等總表的「代號」欄滑動時固定在左邊。原本 797px 的表只看得到前 358px、沒有任何提示。 */
+.tw.more{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 36px),transparent)}
+@media (max-width:600px){table.list th:first-child,table.list td:first-child{position:sticky;left:0;z-index:1;box-shadow:1px 0 0 var(--line)}
+table.list td:first-child{background:var(--bg)}table.list tbody tr:nth-child(even) td:first-child{background:var(--soft)}}

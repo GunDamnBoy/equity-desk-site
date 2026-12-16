@@ -13,5 +13,7 @@ document.querySelectorAll('.chip').forEach(function(c){c.onclick=function(){var 
 q.oninput=f;var dir={};L.tHead.querySelectorAll('th').forEach(function(th,i){th.onclick=function(){dir[i]=-(dir[i]||-1);var rs=Array.from(tb.rows);
 rs.sort(function(a,b){var x=a.cells[i].dataset.v,y=b.cells[i].dataset.v,nx=parseFloat(x),ny=parseFloat(y);var c=(!isNaN(nx)&&!isNaN(ny))?nx-ny:String(x).localeCompare(String(y));return c*dir[i]});
 rs.forEach(function(r){tb.appendChild(r)})}})})();
+/* 寬表格：右邊還有欄位就加 .more（淡出提示），滑到底就拿掉 */
+document.querySelectorAll('.tw').forEach(function(w){var h=function(){w.classList.toggle('more',w.scrollLeft+w.clientWidth<w.scrollWidth-2)};w.addEventListener('scroll',h,{passive:true});addEventListener('resize',h);h()});
 </script>
 <footer>個人研究筆記，由 AI 多代理系統自動產出，非投資建議。數字以 SEC 申報與公開資料為準，可能有誤。</footer></div></main></body></html>
