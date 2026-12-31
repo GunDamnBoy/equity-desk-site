@@ -105,3 +105,7 @@ main h2{border-top:1.5px solid var(--ink);font-size:clamp(26px,2.9vw,46px);line-
 .chip,input.q{border-width:1px}input.q{border-width:0 0 1.5px;padding-left:0;font-size:18px;background:none}
 .callout{border:0;border-top:1.5px solid var(--ink);background:none;padding:18px 0}.callout .ct{font-size:20px}details.toc{border:0;border-top:1px solid var(--ink);padding:0;background:none}figure img{border:0}.evl li{border:0;border-top:1.5px solid var(--warnc);padding:12px 0}footer{border-top-width:1px}
 @media(max-width:860px){.kpi{grid-template-columns:repeat(3,minmax(0,1fr))}.hero{margin-top:28px}}
+/* 內頁站名，同首屏的 .s-mark（2026-12-31） */
+nav.bar .brand{white-space:nowrap}
+@media(max-width:760px){nav.bar .brand{flex:1 0 100%}}
+nav.bar .brand i{font:500 .8em/1 var(--n);font-optical-sizing:none;font-variation-settings:"opsz" 13;letter-spacing:-.01em;margin-left:.22em}nav.bar .brand small{display:inline-block;font:500 14px/1.25 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;letter-spacing:0;margin-left:14px;padding-left:14px;border-left:1px solid currentColor;vertical-align:.2em}@media(min-width:761px) and (max-width:1180px){nav.bar .brand small{display:none}}@media(max-width:760px){nav.bar .brand small{margin-left:10px;padding-left:10px}}
