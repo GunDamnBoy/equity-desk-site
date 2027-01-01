@@ -83,6 +83,8 @@ footer{color:var(--mute);font-size:13px;border-top:1.5px solid var(--line);margi
 /* 手機版寬表格（2026-12-16）：表格比螢幕寬時右緣淡出，提示可以往右滑（.more 由 JS 判斷）；
    評等總表的「代號」欄滑動時固定在左邊。原本 797px 的表只看得到前 358px、沒有任何提示。 */
 .tw.more{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 36px),transparent)}
+/* 只超出一點點的表格（18% 以內）：標題換行、縮到剛好，不讓最右欄被切（p126） */
+.tw.fit table{width:100%;min-width:0}.tw.fit th{white-space:normal}.tw.fit th,.tw.fit td{padding-right:8px}.tw.fit td:first-child,.tw.fit th:first-child{white-space:nowrap}
 @media (max-width:600px){table.list th:first-child,table.list td:first-child{position:sticky;left:0;z-index:1;box-shadow:1px 0 0 var(--line)}
 table.list td:first-child{background:var(--bg)}table.list tbody tr:nth-child(even) td:first-child{background:var(--soft)}}
 
